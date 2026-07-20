@@ -1,1 +1,1 @@
-"""CodeQuest Academy ADK training agent."""
+"""Help and guide in agriculture field"""
