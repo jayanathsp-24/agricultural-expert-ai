@@ -13,9 +13,3 @@ An intelligent, Gemini-powered farming assistant built with the Google Agent Dev
 * **Harvest Tracking:** Calculates expected harvest windows based on planting dates and crop types.
 
 ---
-
-## 🚀 Getting Started
-
-### Prerequisites
-* Standard Windows Python installation (Note: MSYS2/MinGW environments may cause dependency conflicts with `cryptography`).
-* A [Google Gemini API Key](https://aistudio.google.com/).
